@@ -1,0 +1,7 @@
+txn_id,date,merchant,amount,currency,status,category,account_id,notes
+TXN1001,04-09-2024,Flipkart,1000,INR,SUCCESS,Shopping,ACC001,
+TXN1002,2024/02/05,Swiggy,$1200,inr,success,,ACC001,
+TXN1003,17-02-2024,Zomato,2500,USD,SUCCESS,Food,ACC001,SUSPICIOUS
+TXN1004,07-05-2024,Amazon,5000,INR,failed,,ACC001,
+TXN1001,04-09-2024,Flipkart,1000,INR,SUCCESS,Shopping,ACC001,
+TXN1006,03-02-2024,Swiggy,90,USD,failed,Food,ACC002,Refund expected

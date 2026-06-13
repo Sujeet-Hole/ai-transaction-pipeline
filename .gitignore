@@ -1,0 +1,19 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# env files
+.env
+
+# uploaded csv files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# test db
+backend/test.db
+
+# misc
+.DS_Store
+*.log
